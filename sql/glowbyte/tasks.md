@@ -79,6 +79,7 @@ SELECT * FROM A RIGHT JOIN B ON A.a = B.b;
 | NULL |  5   |
 | NULL | NULL |
 | NULL | NULL |
+| NULL | NULL |
 
 SQL-запрос к этой задаче:
 ```sql
